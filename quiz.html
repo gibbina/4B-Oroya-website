@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <title>Quiz di Educazione Civica: Gaming e Gioco d'Azzardo</title>
+        <meta name="description" content="Quiz sul gaming e i giochi d'azzardo">
+        <meta name="keywords" content="Quiz, Gaming, Gioco d'Azzardo, Educazione Civica">
+        <meta name="author" content="Gabriela">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="css/quiz.css">
+    </head>
+
+    <body>   
+        <h1>Quiz: Gaming e Gioco d'Azzardo</h1>
+        <h2>Prova le tue conoscenze!</h2>
+        <nav>
+            <a href="index.html">
+                <div class="navbar ">
+                    <h4>Home</h4>
+                </div>
+            </a>
+            <a href="game.html">
+                <div class="navbar">
+                    <h4>Gomoku</h4>
+                </div>
+            </a>
+            <a href="history.html">
+                <div class="navbar ">
+                    <h4>Storia</h4>
+                </div>
+            </a>
+            <a href="quiz.html">
+                <div class="navbar active">
+                    <h4>Quiz</h4>
+                </div>
+            </a>
+        </nav>
+        <br>
+        <div class="container">
+        <div id="start-screen">
+            <img src="media/azzardo.jpg" alt="Foto Home">
+            <p style="text-align: center;">Rispondi alle 15 domande basate sulle lezioni del modulo di Educazione Civica.</p>
+            <button class="btn" id="start-btn">Inizia il Quiz</button>
+        </div>
+        <div id="quiz-screen" class="hidden">
+            <div id="progress">Domanda 1 di 15</div>
+            <h3 id="question-text">Testo della domanda</h3>
+            <div class="options-container" id="options-box">
+            </div>
+            <button class="btn" id="submit-btn">Verifica Risposta</button>         
+            <div id="feedback" class="hidden"></div>           
+            <button class="btn hidden" id="next-btn">Prossima Domanda</button>
+        </div>
+        <div id="result-screen" class="hidden">
+            <h1>Risultato Finale</h1>
+            <h2 id="score-text" style="color: #F3E7D8;">Hai risposto correttamente a 0 domande su 15</h2>
+            <button class="btn" id="restart-btn">Ripeti il Quiz</button>
+        </div>
+    </div>
+    <script src="js/quiz.js"></script>
+    <footer>
+        <p>
+            Progetto realizzato da <a href="mailto: gabriela.oroyajoaquin@salesiani.novara.it">Gabriela Oroya</a>
+        </p>
+        <p>
+            <a href="https://maps.app.goo.gl/YyLj1EYQtKtVL3yw7" target="_blank">Istituto Salesiano San Lorenzo, Baluardo La Marmora 14 28100 Novara NO</a>
+        </p>
+        <p>
+            Anno scolastico 2025 - 2026 | classe 4B | <a href="https://www.salesianinovara.it/">https://www.salesianinovara.it/</a>
+        </p>
+    </footer>
+    </body>
+</html>
